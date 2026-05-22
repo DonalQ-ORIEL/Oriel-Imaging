@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oriel Imaging — Private &amp; International Radiology Reporting</title>
+  <meta name="description" content="Oriel Imaging provides remote radiology reporting services for public and private healthcare providers, led by Consultant Radiologist Dr Aidan Quinn." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Spline+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Decorative scan-line / grid background -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="nav" id="top">
+    <a href="#top" class="nav__brand">
+      <span class="nav__mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="32" height="32" fill="none">
+          <circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="16" cy="16" r="7" stroke="currentColor" stroke-width="1.5"/>
+          <line x1="16" y1="1" x2="16" y2="31" stroke="currentColor" stroke-width="1.5"/>
+          <line x1="1" y1="16" x2="31" y2="16" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+      </span>
+      <span class="nav__name">Oriel Imaging</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="nav__cta">Get in touch</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section class="hero">
+      <div class="hero__inner">
+        <p class="eyebrow">Private &amp; International Radiology Reporting Services</p>
+        <h1 class="hero__title">Oriel&nbsp;Imaging</h1>
+        <p class="hero__lede">
+          Remote diagnostic radiology reporting for public and private healthcare
+          providers — accurate, accredited, and delivered on your timeline,
+          domestically and internationally.
+        </p>
+        <div class="hero__actions">
+          <a href="#services" class="btn btn--solid">Our services</a>
+          <a href="#about" class="btn btn--ghost">Meet Dr Quinn</a>
+        </div>
+      </div>
+      <div class="hero__scan" aria-hidden="true">
+        <div class="scan-card">
+          <div class="scan-card__ring"></div>
+          <div class="scan-card__ring scan-card__ring--2"></div>
+          <div class="scan-card__ring scan-card__ring--3"></div>
+          <div class="scan-card__cross"></div>
+          <span class="scan-card__label">CT · MRI · X-RAY</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="section__head">
+        <span class="section__num">01</span>
+        <h2 class="section__title">About Dr Aidan Quinn</h2>
+      </div>
+
+      <div class="about">
+        <div class="about__portrait">
+          <div class="portrait-frame">
+            <div class="portrait-placeholder" aria-hidden="true">
+              <svg viewBox="0 0 120 120" width="100%" height="100%" fill="none">
+                <circle cx="60" cy="44" r="22" stroke="currentColor" stroke-width="2"/>
+                <path d="M20 104c0-22 18-34 40-34s40 12 40 34" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <figcaption class="portrait-cap">Dr Aidan Quinn</figcaption>
+          </div>
+        </div>
+
+        <div class="about__body">
+          <p>
+            <strong>Professor Aidan Quinn</strong> is an accredited Consultant
+            Radiologist with extensive experience working at
+            <strong>Our Lady of Lourdes Hospital, Drogheda</strong> and
+            <strong>Louth County Hospital, Dundalk</strong>. A graduate of
+            <strong>Trinity College Dublin</strong>, Dr Quinn is a Professor of
+            Radiology, teaching and lecturing through the Lourdes Hospital and the
+            <strong>Royal College of Surgeons in Ireland (RCSI)</strong>.
+          </p>
+          <p>
+            Competent across all areas of diagnostic imaging, with particular
+            expertise in neuroradiology, musculoskeletal, abdominal, and
+            emergency reporting.
+          </p>
+          <ul class="creds">
+            <li><span>Accreditation</span>Consultant Radiologist</li>
+            <li><span>Education</span>Trinity College Dublin</li>
+            <li><span>Academic</span>Professor of Radiology, RCSI</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section section--alt" id="services">
+      <div class="section__head">
+        <span class="section__num">02</span>
+        <h2 class="section__title">Services</h2>
+      </div>
+
+      <p class="section__intro">
+        <strong>Oriel Imaging</strong> is a private imaging company offering remote
+        radiology reporting services for both public and private healthcare
+        providers, domestically and internationally.
+      </p>
+
+      <div class="cards">
+        <article class="card">
+          <span class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6">
+              <rect x="3" y="3" width="18" height="18" rx="2"/>
+              <path d="M3 9h18M9 21V9"/>
+            </svg>
+          </span>
+          <h3>CT, MRI &amp; X-ray</h3>
+          <p>Comprehensive reporting on CT, MRI, and X-ray examinations across all body regions.</p>
+        </article>
+
+        <article class="card">
+          <span class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M12 3v18M3 12h18" stroke-linecap="round"/>
+              <circle cx="12" cy="12" r="9"/>
+            </svg>
+          </span>
+          <h3>Overflow &amp; Outsourced</h3>
+          <p>Flexible support for overflow or fully outsourced reporting, scaled to your workload.</p>
+        </article>
+
+        <article class="card">
+          <span class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6z"/>
+              <path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <h3>Specialty Reporting</h3>
+          <p>Sub-specialty reporting in neuroradiology, MSK, body, and emergency imaging.</p>
+        </article>
+
+        <article class="card">
+          <span class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6">
+              <rect x="4" y="4" width="16" height="16" rx="3"/>
+              <path d="M8 12l2.5 2.5L16 9" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <h3>GDPR Compliant</h3>
+          <p>Full compliance with data protection and GDPR standards on every report.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="section__head">
+        <span class="section__num">03</span>
+        <h2 class="section__title">Contact</h2>
+      </div>
+
+      <div class="contact">
+        <div class="contact__copy">
+          <p>For professional inquiries or collaborations, please get in touch.</p>
+          <a class="contact__email" href="mailto:info@orielimaging.ie">info@orielimaging.ie</a>
+        </div>
+        <form class="contact__form" id="enquiryForm" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required />
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn btn--solid btn--full">Send enquiry</button>
+          <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <span class="footer__brand">Oriel Imaging</span>
+      <span class="footer__meta">© <span id="year"></span> Oriel Imaging. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
